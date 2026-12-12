@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QVAN 자동작성기</string>
+    <string name="accessibility_desc">모든 VAN사 QVAN 가맹점 신청 화면에 사업자 및 정산 정보를 자동 입력합니다.</string>
+</resources>
